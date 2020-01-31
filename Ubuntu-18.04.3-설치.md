@@ -21,8 +21,10 @@ sudo mkdir ~/virtualenvs
 virtualenv --system-site-packages -p python3 ~/virtualenvs/py3.6.8
 virtualenv --system-site-packages -p python2 ~/virtualenvs/py2.7.15
 sudo gedit ~/.bashrc
-alias py3="source ~/virtualenvs/py3.6.8/bin/activate"
-alias py2="source ~/virtualenvs/py2.7.15/bin/activate"
+```
+> alias py3="source ~/virtualenvs/py3.6.8/bin/activate"\
+> alias py2="source ~/virtualenvs/py2.7.15/bin/activate"
+```
 source ~/.bashrc
 ```
 #### NAS 마운트
