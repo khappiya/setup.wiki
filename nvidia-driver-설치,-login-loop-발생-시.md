@@ -61,6 +61,18 @@ sudo reboot
 
 > Ctrl+Alt+F7
 
+### 초기 드라이버 설치 (Ubuntu 16.04)
+```
+sudo apt-get purge nvidia* 
+sudo add-apt-repository ppa:graphics-drivers
+sudo apt-get update
+sudo apt-get install nvidia-384
+#Reboot computer
+#Check
+lsmod | grep nvidia 
+Hold the Version
+sudo apt-mark hold nvidia-384
+```
 
 ### login loop 발생 시 (Ubuntu 16.04)
 
