@@ -1,7 +1,5 @@
 참고: https://itsfoss.com/upgrade-linux-kernel-ubuntu/
 
-`sudo add-apt-repository ppa:teejee2008/ppa`
-
-`sudo apt-get update`
-
+`sudo add-apt-repository ppa:teejee2008/ppa`\
+`sudo apt-get update`\
 `sudo apt-get install ukuu`
