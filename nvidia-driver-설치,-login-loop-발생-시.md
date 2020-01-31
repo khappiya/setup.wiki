@@ -1,4 +1,4 @@
-### Ubuntu 18.04.2 기준
+### 초기 드라이버 설치 (Ubuntu 18.04.2)
 #### 0. 업데이트
 
 `sudo add-apt-repository ppa:graphics-drivers/ppa`
@@ -20,3 +20,26 @@
 #### 3. 재부팅
 
 `sudo reboot`
+
+### login loop, black screen 발생 시 (Ubuntu 18.04.2)
+
+#### 0. tty1 login, 업데이트
+> Ctrl+Alt+F1
+
+`sudo apt-get update`
+
+#### 1. 기존 드라이버 삭제
+
+`sudo apt-get --purge remove nvidia-*`
+
+#### 2. 드라이버 재설치
+
+`sudo apt install nvidia-driver-430`
+
+#### 3. 재부팅
+
+`sudo reboot`
+
+#### (필요 시) GUI로 전환
+
+> Ctrl+Alt+F7
