@@ -26,6 +26,7 @@
 #### 0. tty1 login, 업데이트
 
 > Ctrl+Alt+F1
+
 `sudo apt-get update`
 
 #### 1. 기존 드라이버 삭제
