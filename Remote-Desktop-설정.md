@@ -71,3 +71,21 @@ lightdm 선택
 IP: 192.168.0.XX\
 external port: tcp/udp(1000X)\
 internal port: tcp/udp(3389)
+
+### Ubuntu 16.04
+
+`sudo ufw allow 5900`\
+`sudo ufw allow 5901`\
+`vino-passwd`\
+`vino-preferences`\
+`sudo apt-get install xrdp`\
+`sudo apt-get update `\
+`sudo apt-get install mate-core mate-desktop-environment mate-notification-daemon`\
+`sudo apt install mate-desktop-environment-extras`\
+`sudo sed -i.bak '/fi/a #xrdp multiple users configuration \n mate-session \n' /etc/xrdp/startwm.sh`\
+`service xrdp start`\
+`sudo gedit /etc/xrdp/xrdp.ini`
+> [globals]\
+> port=3389
+
+`sudo reboot`
