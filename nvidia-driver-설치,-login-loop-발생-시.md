@@ -1,6 +1,5 @@
 ### Ubuntu 18.04.2 기준
 0. 업데이트
-
     sudo add-apt-repository ppa:graphics-drivers/ppa
 
 sudo apt-get update
