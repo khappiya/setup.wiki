@@ -1,21 +1,22 @@
 ### Ubuntu 18.04.2 기준
-0. 업데이트
-    sudo add-apt-repository ppa:graphics-drivers/ppa
+#### 0. 업데이트
 
-sudo apt-get update
+`sudo add-apt-repository ppa:graphics-drivers/ppa`
 
-1. 설치 가능한 드라이버 리스트 확인
+`sudo apt-get update`
 
-ubuntu-drivers devices
+#### 1. 설치 가능한 드라이버 리스트 확인
 
-2-1. 특정 버전 드라이버 설치
+`ubuntu-drivers devices`
 
-sudo apt install nvidia-driver-430
+#### 2-1. 특정 버전 드라이버 설치
 
-2-2. 드라이버 자동 설치
+`sudo apt install nvidia-driver-430`
 
-sudo ubuntu-drivers autoinstall 
+#### 2-2. 드라이버 자동 설치
 
-3. 재부팅
+`sudo ubuntu-drivers autoinstall `
 
-sudo reboot
+#### 3. 재부팅
+
+`sudo reboot`
