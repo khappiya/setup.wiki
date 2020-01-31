@@ -5,6 +5,8 @@
 
 `sudo apt-get update`
 
+`sudo apt-get install lightdm`
+
 #### 1. 설치 가능한 드라이버 리스트 확인
 
 `ubuntu-drivers devices`
