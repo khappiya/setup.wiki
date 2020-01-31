@@ -26,3 +26,20 @@ e.g.) ~/virtualenvs/py3.6.8_cv 가상환경에 설치 시
     `-D WITH_FFMPEG=ON \`\
     `-D WITH_XINE=ON \`\
     `-D BUILD_NEW_PYTHON_SUPPORT=ON ..`
+
+#### cpu thread 개수 확인인
+
+`nproc`
+
+#### 설치
+
+`make -j20 VERBOSE=1`\
+`sudo make install`
+
+#### 설치 확인
+
+`source ~/virtualenvs/py3.6.8_cv/bin/activate`\
+`python`
+
+> import cv2\
+> cv2.getBuildInformation()
