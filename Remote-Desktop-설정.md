@@ -55,7 +55,7 @@ lightdm 선택
 > password=ask\
 > ip=127.0.0.1\
 > port=-1\
-> code=20\
+> code=20
 
 #### 5. xrdp 재시작
 
