@@ -1,10 +1,8 @@
 ### 초기 드라이버 설치 (Ubuntu 18.04.2)
 #### 0. 업데이트
 
-`sudo add-apt-repository ppa:graphics-drivers/ppa`
-
-`sudo apt-get update`
-
+`sudo add-apt-repository ppa:graphics-drivers/ppa`\
+`sudo apt-get update`\
 `sudo apt-get install lightdm`
 
 #### 1. 설치 가능한 드라이버 리스트 확인
@@ -26,8 +24,8 @@
 ### login loop, black screen 발생 시 (Ubuntu 18.04.2)
 
 #### 0. tty1 login, 업데이트
-> Ctrl+Alt+F1
 
+> Ctrl+Alt+F1
 `sudo apt-get update`
 
 #### 1. 기존 드라이버 삭제
