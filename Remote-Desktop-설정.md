@@ -66,4 +66,4 @@ lightdm 선택
 `nano ~/.bashrc`
 > fcitx > /dev/null 2>&1
 
-#### 7. port-foward
+#### 7. 공유기 port-foward
