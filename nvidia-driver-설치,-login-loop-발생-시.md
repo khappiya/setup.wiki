@@ -1,25 +1,33 @@
 ### 초기 드라이버 설치 (Ubuntu 18.04.2)
 #### 0. 업데이트
-
-`sudo add-apt-repository ppa:graphics-drivers/ppa`\
-`sudo apt-get update`\
-`sudo apt-get install lightdm`
-
+```
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt-get update
+sudo apt-get install lightdm
+```
 #### 1. 설치 가능한 드라이버 리스트 확인
 
-`ubuntu-drivers devices`
+```
+ubuntu-drivers devices
+```
 
 #### 2-1. 특정 버전 드라이버 설치
 
-`sudo apt install nvidia-driver-430`
+```
+sudo apt install nvidia-driver-430
+```
 
 #### 2-2. 드라이버 자동 설치
 
-`sudo ubuntu-drivers autoinstall `
+```
+sudo ubuntu-drivers autoinstall 
+```
 
 #### 3. 재부팅
 
-`sudo reboot`
+```
+sudo reboot
+```
 
 ### login loop, black screen 발생 시 (Ubuntu 18.04.2)
 
@@ -27,20 +35,41 @@
 
 > Ctrl+Alt+F1
 
-`sudo apt-get update`
+```
+sudo apt-get update
+```
 
 #### 1. 기존 드라이버 삭제
 
-`sudo apt-get --purge remove nvidia-*`
+```
+sudo apt-get --purge remove nvidia-*
+```
 
 #### 2. 드라이버 재설치
 
-`sudo apt install nvidia-driver-430`
+```
+sudo apt install nvidia-driver-430
+```
 
 #### 3. 재부팅
 
-`sudo reboot`
+```
+sudo reboot
+```
 
 #### (필요 시) GUI로 전환
 
 > Ctrl+Alt+F7
+
+### login loop 발생 시 (Ubuntu 16.04)
+
+#### 0. tty1 login
+
+> Ctrl+Alt+F1
+
+#### 1. xorg.conf 확인
+
+```
+sudo rm /etc/X11/xorg.conf
+sudo reboot
+```
