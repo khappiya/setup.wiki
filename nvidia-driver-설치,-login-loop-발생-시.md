@@ -61,13 +61,34 @@ sudo reboot
 
 > Ctrl+Alt+F7
 
+
 ### login loop 발생 시 (Ubuntu 16.04)
 
 #### 0. tty1 login
 
 > Ctrl+Alt+F1
 
-#### 1. xorg.conf 확인
+#### 1. 드라이버 재설치
+```
+#check installed version
+dpkg -l | grep nvidia
+dpkg -l | grep cuda #optional
+#remove previous cuda and graphic driver
+sudo apt-get --purge remove nvidia-*
+sudo apt-get --purge remove cuda-* #optional
+#add repository
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt-get update
+#install
+sudo apt-get install nvidia-390
+#reboot
+sudo reboot
+#check
+nvidia-smi
+dpkg -l | grep nvidia
+```
+
+#### 2. xorg.conf 확인
 
 ```
 sudo rm /etc/X11/xorg.conf
