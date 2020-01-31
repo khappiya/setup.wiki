@@ -67,3 +67,7 @@ lightdm 선택
 > fcitx > /dev/null 2>&1
 
 #### 7. 공유기 port-foward
+
+IP: 192.168.0.XX\
+external port: tcp/udp(1000X)\
+internal port: tcp/udp(3389)
