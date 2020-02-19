@@ -156,10 +156,6 @@ Disk /dev/loop15: 160.2 MiB, 167931904 bytes, 327992 sectors
 Units: sectors of 1 * 512 = 512 bytes
 Sector size (logical/physical): 512 bytes / 512 bytes
 I/O size (minimum/optimal): 512 bytes / 512 bytes
-user@WS-TITAN-RTX:~$ sudo mkfs.ntfs /dev/sda2 -f
-Cluster size has been automatically set to 4096 bytes.
-Creating NTFS volume structures.
-mkntfs completed successfully. Have a nice day.
 ```
 
 #### 2. ntfs-3g 패키지 설치
@@ -169,6 +165,13 @@ mkntfs completed successfully. Have a nice day.
 #### 3. ntfs로 포맷
 
 `sudo mkfs.ntfs /dev/sdb1 -f`
+
+```
+user@WS-TITAN-RTX:~$ sudo mkfs.ntfs /dev/sda2 -f
+Cluster size has been automatically set to 4096 bytes.
+Creating NTFS volume structures.
+mkntfs completed successfully. Have a nice day.
+```
 
 #### 4. 하드디스크 마운트 목록 확인
 
