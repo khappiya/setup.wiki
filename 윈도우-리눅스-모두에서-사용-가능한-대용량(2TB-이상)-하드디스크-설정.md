@@ -8,7 +8,7 @@
 
 `sudo fdisk -l`
 
-'''
+```
 user@WS-TITAN-RTX:~$ sudo fdisk -l
 [sudo] password for user: 
 Disk /dev/loop0: 1008 KiB, 1032192 bytes, 2016 sectors
@@ -160,7 +160,7 @@ user@WS-TITAN-RTX:~$ sudo mkfs.ntfs /dev/sda2 -f
 Cluster size has been automatically set to 4096 bytes.
 Creating NTFS volume structures.
 mkntfs completed successfully. Have a nice day.
-'''
+```
 
 #### 2. ntfs-3g 패키지 설치
 
