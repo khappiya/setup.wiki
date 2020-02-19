@@ -164,7 +164,7 @@ I/O size (minimum/optimal): 512 bytes / 512 bytes
 
 #### 3. ntfs로 포맷
 
-`sudo mkfs.ntfs /dev/sdb1 -f`
+`sudo mkfs.ntfs /dev/sda2 -f`
 
 ```
 user@WS-TITAN-RTX:~$ sudo mkfs.ntfs /dev/sda2 -f
